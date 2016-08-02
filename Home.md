@@ -1,1 +1,1 @@
-# **qt-word wiki **
+**qt-word wiki **
